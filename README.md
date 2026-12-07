@@ -37,6 +37,7 @@ The project consists of student and course reference datasets, together with enr
 - Data Cleaning & Transformation
 - Data Modeling
 - KPI Development
+- Exploratory Data Analysis
 - Data Visualization
 
 ## Project Workflow
