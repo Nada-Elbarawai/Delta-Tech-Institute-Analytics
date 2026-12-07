@@ -36,11 +36,8 @@ The project consists of student and course reference datasets, together with enr
 - DAX
 - Data Cleaning & Transformation
 - Data Modeling
-- Folder Connector
 - KPI Development
-- Exploratory Data Analysis (EDA)
 - Data Visualization
-- Business Intelligence
 
 ## Project Workflow
 
